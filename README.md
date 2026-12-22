@@ -6,7 +6,7 @@
 
 # Greg Baker
 
-**Principal Engineer** | AI Agents and Agentic Automation | AI for Cybersecurity | Infrastructure as Code | Linux, Bash, and Telecom at Scale
+**Principal Engineer** | AI Agents and Agentic Automation | AI for Cybersecurity | Infrastructure as Code | Linux, Cloud, and Telecom at Scale
 
 St. Louis, Missouri
 
