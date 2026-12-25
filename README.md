@@ -23,7 +23,7 @@ St. Louis, Missouri
 
 I build AI agents and automation that run real infrastructure. I have spent 20+ years as an engineer in telecom, designing secure, resilient systems where AI agents, infrastructure as code, and fully automated deployment pipelines do the heavy lifting.
 
-Today my focus is agentic AI for operations and security: AI agents and the Model Context Protocol (MCP) for security and GRC automation, AI assisted code generation, and machine learning with Python, grounded in Linux, Bash, and shell scripting, plus deep cybersecurity and network engineering.
+Today my focus is agentic AI for operations and security: AI agents and the Model Context Protocol (MCP) for security and GRC automation, AI assisted code generation, and machine learning with Python, grounded in Linux, cloud, and shell scripting, plus deep cybersecurity and network engineering.
 
 Security, packets, unix, crypto, telephony, oxford commas, and radio.
 
